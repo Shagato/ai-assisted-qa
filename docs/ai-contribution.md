@@ -1,6 +1,6 @@
 # AI contribution and review
 
-The project owner requested a local AI-assisted QA case study with executable tests and observed evidence. Codex chose the fictional return workflow, drafted its specification, designed the test cases, implemented the reference function and ran the suite. The owner has yet to review the decisions or rerun the suite. This record summarizes the work performed in this session.
+The project owner requested a local AI-assisted QA case study with executable tests and observed evidence. Codex chose the fictional return workflow, drafted its specification, designed the test cases, implemented the reference function and ran the suite. The owner has yet to review the decisions or rerun the suite. The idea review below records Codex’s decisions during implementation.
 
 | Candidate idea | Disposition and reason |
 | --- | --- |
@@ -12,4 +12,12 @@ The project owner requested a local AI-assisted QA case study with executable te
 
 Codex checked expectations against the written rule table and used fixed dates in the tests. The expected answers are independent of the implementation's deadline constant, so replacing the constant can reveal an error. The same assistant authored both the implementation and the tests. An independent review of policy and coverage is still useful.
 
-For an owner-led review, calculate R03 and R04 by hand, explain the priority in R09, and rerun both commands. Record your actual observations if you add them to the case study.
+## Owner review pending
+
+| Review item | Evidence to record after completing it |
+| --- | --- |
+| Calculate R03 and R04 by hand | The elapsed days and expected decision for each date pair |
+| Review R09 | Whether the chosen rejection reason is clear when both flags apply, and what you would change if needed |
+| Rerun the baseline and controls | Your command output and the case IDs that catch each deliberate deadline change |
+
+Codex did the local polish verification. The review items above remain open for the owner.

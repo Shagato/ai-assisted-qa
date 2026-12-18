@@ -4,6 +4,8 @@ Test a fictional retailer's return eligibility policy. The shopper can request a
 
 **Local evidence.** All 15 checks passed against the intended policy. The same suite caught two deliberately introduced return-window errors. [Execution results](docs/test-results.md)
 
+**Ownership.** The owner commissioned the exercise. Codex designed the case study, wrote the reference function and tests, and ran them. The owner’s independent review and rerun are pending. [Contribution record](docs/ai-contribution.md)
+
 ## Reproduce locally
 
 Use Python 3.10 or later and run these commands from the repository root. The recorded run used Python 3.14.4.

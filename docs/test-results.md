@@ -10,4 +10,6 @@ Codex ran the suite on December 18, 2026, using Python 3.14.4 on Linux. Inputs w
 
 The control script exited 0 after verifying both exact failure sets. The controls changed the deadline temporarily in memory. They are deliberate regressions used to verify the tests and carry no claim about a production defect.
 
-The reference policy meets the 15 scoped expectations. The work is committed locally. The owner's independent rerun is pending, and CI was skipped as requested. The suite covers date and rule handling at the Python boundary.
+The reference policy meets the 15 scoped expectations. The suite covers date and rule handling at the Python boundary. The owner’s independent rerun is pending.
+
+Codex reran the baseline and both controls during the local polish pass. The 15 baseline cases passed again, and both controls reproduced the failure sets above.
