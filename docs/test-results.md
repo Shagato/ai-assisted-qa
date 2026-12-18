@@ -13,3 +13,7 @@ The control script exited 0 after verifying both exact failure sets. The control
 The reference policy meets the 15 scoped expectations. The suite covers date and rule handling at the Python boundary. The owner’s independent rerun is pending.
 
 Codex reran the baseline and both controls during the local polish pass. The 15 baseline cases passed again, and both controls reproduced the failure sets above.
+
+## Follow-up run
+
+Codex added R16 for an expired final-sale item that had already been returned. The reference function returned `ALREADY_RETURNED`, matching the documented precedence. All 16 tests passed. The 29-day control produced 14 passes and the two expected failures (R03 and R05). The 31-day control produced 15 passes and the one expected failure (R04). The verification script exited 0.

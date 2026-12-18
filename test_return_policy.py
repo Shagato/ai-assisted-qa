@@ -82,3 +82,9 @@ class ReturnPolicyTests(unittest.TestCase):
     def test_r15_already_returned_integer_raises_type_error(self):
         with self.assertRaises(TypeError):
             self.evaluate(INSIDE_WINDOW, already_returned=1)
+
+    def test_r16_already_returned_wins_when_all_rejection_rules_apply(self):
+        self.assertIs(
+            self.evaluate(EXPIRED, final_sale=True, already_returned=True),
+            Decision.ALREADY_RETURNED,
+        )

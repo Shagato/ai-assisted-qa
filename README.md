@@ -2,7 +2,7 @@
 
 Test a fictional retailer's return eligibility policy. The shopper can request a return up to and including day 30 after delivery. Final-sale items and items already returned are ineligible. The case study focuses on deadline accuracy, rejection reasons and input validation.
 
-**Local evidence.** All 15 checks passed against the intended policy. The same suite caught two deliberately introduced return-window errors. [Execution results](docs/test-results.md)
+**Local evidence.** All 16 checks passed against the intended policy. The same suite caught two deliberately introduced return-window errors. [Execution results](docs/test-results.md)
 
 **Ownership.** The owner commissioned the exercise. Codex designed the case study, wrote the reference function and tests, and ran them. The owner’s independent review and rerun are pending. [Contribution record](docs/ai-contribution.md)
 

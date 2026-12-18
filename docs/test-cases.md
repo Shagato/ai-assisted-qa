@@ -19,5 +19,17 @@ The normal delivery date is April 1, 2026. Use both flags as false unless listed
 | R13 | POL-01 | Request supplied as a timestamp | TypeError |
 | R14 | POL-01 | Final-sale flag supplied as the string “false” | TypeError |
 | R15 | POL-01 | Already-returned flag supplied as integer 1 | TypeError |
+| R16 | POL-03, POL-04, POL-05 | May 2 request for an already-returned final-sale item | Already returned |
+
+## Rejection decision table
+
+This table assumes valid input and a request on or after delivery. Each cell references an executed case.
+
+| Already returned | Final sale | Within the window | Past the window |
+| --- | --- | --- | --- |
+| No | No | Eligible (R02) | Window expired (R04) |
+| No | Yes | Final sale (R07) | Final sale (R10) |
+| Yes | No | Already returned (R08) | Already returned (R11) |
+| Yes | Yes | Already returned (R09) | Already returned (R16) |
 
 See [recorded results](test-results.md) for the baseline and the two deliberate regressions.

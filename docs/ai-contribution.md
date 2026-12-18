@@ -12,6 +12,10 @@ The project owner requested a local AI-assisted QA case study with executable te
 
 Codex checked expectations against the written rule table and used fixed dates in the tests. The expected answers are independent of the implementation's deadline constant, so replacing the constant can reveal an error. The same assistant authored both the implementation and the tests. An independent review of policy and coverage is still useful.
 
+## Follow-up coverage review
+
+Codex mapped the rejection reasons across both item flags and the deadline. This exposed one missing combination where all three rejection conditions apply together. Codex added R16 and ran the 16-case suite and deadline controls. The existing policy still takes the already-returned reason first. The [decision table](test-cases.md#rejection-decision-table) shows the complete set of combinations.
+
 ## Owner review pending
 
 | Review item | Evidence to record after completing it |
